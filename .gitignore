@@ -1,0 +1,19 @@
+# Entorno
+qiskit-env/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Credenciales de IBM Quantum: NUNCA subirlas
+*.env
+.env
+qiskit-ibm.json
+**/qiskit-ibm.json
+
+# Sistema
+.DS_Store
+Thumbs.db
