@@ -3,3 +3,4 @@ qiskit-ibm-runtime
 jupyterlab
 numpy
 matplotlib
+qiskit-aer
